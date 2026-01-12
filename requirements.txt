@@ -1,0 +1,6 @@
+# Hotel Enrichment Pipeline - Dependencies
+# Install with: pip3 install -r requirements.txt
+
+pandas>=2.0.0
+openpyxl>=3.1.0
+requests>=2.28.0
